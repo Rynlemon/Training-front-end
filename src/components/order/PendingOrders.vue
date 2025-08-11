@@ -1,0 +1,39 @@
+<template>
+  <div class="pending-orders">
+    <h1>待发货订单</h1>
+    <div class="content">
+      <p>这是待发货订单页面的内容</p>
+    </div>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'PendingOrders'
+}
+</script>
+
+<style scoped>
+.pending-orders {
+  padding: 20px;
+}
+
+.pending-orders h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.content {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.content p {
+  color: #666;
+  font-size: 18px;
+  margin: 0;
+}
+</style> 
